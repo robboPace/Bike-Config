@@ -90,7 +90,7 @@ header h2 {
 #layer0 { z-index: 4; }
 #layer1 { z-index: 3; }
 #layer2 { z-index: 5; }
-#layer2b { z-index: 5.5; }
+#layer2b { z-index: 3; }
 #layer3 { z-index: 1; }
 #layer4 { z-index: 2; }
 #layer5 { z-index: 6; }
@@ -545,42 +545,49 @@ const roadSteps = [
             [
                 "Sram Rival 2x12",
                 "Groupsets/SramRival2x12.png",
-                "Quickpro/QP_ERONE_Large/Shifters/SramE1.png",
+                "Cassettes/RivalCassette.png",
                 0
             ],
 
             [
                 "Sram Force 2x12",
                 "Groupsets/SramForce2x12.png",
-                "Quickpro/QP_ERONE_Large/Shifters/SramE1.png",
+                "Cassettes/ForceCassette.png",
                 0
             ],
 
             [
                 "Sram Red 2x12",
                 "Groupsets/SramRed2x12.png",
-                "Quickpro/QP_ERONE_Large/Shifters/SramE1.png",
+                "Cassettes/RedCassette.png",
+                0
+            ],
+
+            [
+                "Sram Force 1x13",
+                "Groupsets/SramForceXPLR_Road.png",
+                "Cassettes/ForceXPLRCassette.png",
                 0
             ],
 
             [
                 "Shimano 105 Di2 2x12",
                 "Groupsets/Shimano1052x12.png",
-                "Quickpro/QP_ERONE_Large/Shifters/ShimanoDi2.png",
+                "Cassettes/105Cassette.png",
                 1733
             ],
 
             [
                 "Shimano Ultegra Di2 2x12",
                 "Groupsets/ShimanoUltegra2x12.png",
-                "Quickpro/QP_ERONE_Large/Shifters/ShimanoDi2.png",
+                "Cassettes/UltegraCassette.png",
                 2491
             ],
 
             [
                 "Shimano Dura Ace Di2 2x12",
                 "Groupsets/ShimanoDuraAce2x12.png",
-                "Quickpro/QP_ERONE_Large/Shifters/ShimanoDi2.png",
+                "Cassettes/DuraAceCassette.png",
                 3897
             ]
 
@@ -705,7 +712,11 @@ const gravelSteps = [
         title: "Wheels",
         description: "Choose your gravel wheels.",
         options: [
-
+            [
+                "DT Swiss G1800",
+                "Wheels/DtSwissG1800.png",
+                400
+            ],
             [
                 "Rore Gravel 45 Race",
                 "Wheels/RoreGravel45Race.png",
@@ -728,6 +739,18 @@ const gravelSteps = [
                 "Sram Rival XPLR 1x13",
                 "Groupsets/SramRivaelXPLR_Gravel.png",
                 0
+            ],[
+                "Sram Force XPLR 1x13",
+                "Groupsets/SramForceXPLR_Gravel.png",
+                0
+            ],[
+                "Sram Red XPLR 1x13",
+                "Groupsets/SramRedXPLR_Gravel.png",
+                0
+            ],[
+                "Shimano GRX RX717",
+                "Groupsets/ShimanoGRXRX717.png",
+                1447
             ]
         ]
     },
@@ -773,17 +796,38 @@ const gravelSteps = [
                 "Schwalbe Thunderburt 2.1",
                 "Tires/SchwalbeThunderburt.png",
                 145
-            ]
+            ],[
+                "Schwalbe G-One RS",
+                "Tires/SchwalbeGOneRS.png",
+                158
+            ],[
+                "Schwalbe G-One R",
+                "Tires/SchwalbeGOneR.png",
+                158
+            ],[
+                "Continental Dubnital 50",
+                "Tires/ContiDubnital.png",
+                158
+            ],
 
         ]
     },
 
     {
-        title: "Saddle",
-        description: "Choose your saddle.",
+        title: "Finishing kit",
+        description: "Choose your finishing kit.",
         options: [
 
-            // Add Gravel saddle options here.
+            [
+                "Basic",
+                100
+            ],[
+                "Premium",
+                200
+            ],[
+                "Deluxe",
+                300
+            ]
 
         ]
     }
